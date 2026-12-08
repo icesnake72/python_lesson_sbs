@@ -1,7 +1,8 @@
-/__pycache__/
+__pycache__/
 
 *.webp
 *.png
+*.exe
 
 news_config.json
 weather_config.json
