@@ -3,6 +3,8 @@ __pycache__/
 *.webp
 *.png
 *.exe
+*.csv
+*.xlsx
 
 news_config.json
 weather_config.json
